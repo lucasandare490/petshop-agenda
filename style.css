@@ -1,0 +1,220 @@
+:root {
+    --primary: #4f46e5;
+    --primary-hover: #4338ca;
+    --bg: #f3f4f6;
+    --text: #111827;
+    --text-muted: #6b7280;
+    --white: #ffffff;
+    --border: #e5e7eb;
+    --danger: #ef4444;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    padding-bottom: 50px;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+header {
+    background: var(--white);
+    border-bottom: 1px solid var(--border);
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.controles-topo {
+    display: flex;
+    gap: 12px;
+}
+
+input, textarea {
+    padding: 10px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    font-size: 0.95rem;
+    outline-color: var(--primary);
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    border-radius: 6px;
+    transition: 0.2s;
+    font-weight: 600;
+}
+
+#abrir-modal {
+    background: var(--primary);
+    color: white;
+    padding: 10px 18px;
+}
+
+#abrir-modal:hover {
+    background: var(--primary-hover);
+}
+
+.periodo-container {
+    margin-top: 35px;
+}
+
+.periodo-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 12px;
+    margin-bottom: 15px;
+}
+
+.icone {
+    font-size: 1.4rem;
+}
+
+.periodo-info h3 {
+    font-size: 1.1rem;
+    margin: 0;
+}
+
+.periodo-info p {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    margin: 0;
+}
+
+.lista-agendamentos {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.card-agendamento {
+    background: var(--white);
+    padding: 16px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+    border: 1px solid var(--border);
+}
+
+.card-time {
+    font-weight: 800;
+    color: var(--primary);
+    font-size: 1.2rem;
+    min-width: 70px;
+}
+
+.card-details {
+    flex: 1;
+    margin: 0 20px;
+}
+
+.card-details b {
+    font-size: 1.1rem;
+    display: block;
+    color: var(--text);
+}
+
+.card-details span {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}
+
+.btn-remove {
+    background: #fee2e2;
+    color: var(--danger);
+    padding: 6px 12px;
+}
+
+.btn-remove:hover {
+    background: var(--danger);
+    color: white;
+}
+
+#modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 100;
+    backdrop-filter: blur(3px);
+}
+
+.modal-hidden {
+    display: none !important;
+}
+
+.modal {
+    background: var(--white);
+    padding: 32px;
+    border-radius: 12px;
+    width: 95%;
+    max-width: 450px;
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+#fechar-modal {
+    background: transparent;
+    font-size: 1.8rem;
+    color: var(--text-muted);
+}
+
+form label {
+    display: block;
+    margin: 15px 0 5px;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+form input, 
+form textarea {
+    width: 100%;
+}
+
+.row {
+    display: flex;
+    gap: 15px;
+}
+
+.row > div {
+    flex: 1;
+}
+
+.btn-primary {
+    background: var(--primary);
+    color: white;
+    padding: 14px;
+    width: 100%;
+    margin-top: 25px;
+    font-size: 1rem;
+}

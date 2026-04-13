@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PetShop - Agenda</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container header-content">
+            <h1>Agenda de Atendimentos</h1>
+            <div class="controles-topo">
+                <input type="date" id="filtro-data">
+                <button id="abrir-modal">+ Novo agendamento</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="periodo-container">
+            <div class="periodo-header">
+                <span class="icone">🌤️</span>
+                <div class="periodo-info">
+                    <h3>Manhã</h3>
+                    <p>09:00 - 12:00</p>
+                </div>
+            </div>
+            <div id="lista-manha" class="lista-agendamentos"></div>
+        </section>
+
+        <section class="periodo-container">
+            <div class="periodo-header">
+                <span class="icone">☀️</span>
+                <div class="periodo-info">
+                    <h3>Tarde</h3>
+                    <p>13:00 - 18:00</p>
+                </div>
+            </div>
+            <div id="lista-tarde" class="lista-agendamentos"></div>
+        </section>
+
+        <section class="periodo-container">
+            <div class="periodo-header">
+                <span class="icone">🌙</span>
+                <div class="periodo-info">
+                    <h3>Noite</h3>
+                    <p>19:00 - 21:00</p>
+                </div>
+            </div>
+            <div id="lista-noite" class="lista-agendamentos"></div>
+        </section>
+    </main>
+
+    <div id="modal-overlay" class="modal-hidden">
+        <div class="modal">
+            <div class="modal-header">
+                <h2>Agende um atendimento</h2>
+                <button id="fechar-modal">&times;</button>
+            </div>
+            <form id="form-agendamento">
+                <label for="tutor">Nome do Tutor *</label>
+                <input type="text" id="tutor" required placeholder="Nome do proprietário">
+                
+                <label for="pet">Nome do Pet *</label>
+                <input type="text" id="pet" required placeholder="Nome do animal">
+                
+                <label for="telefone">Telefone *</label>
+                <input type="tel" id="telefone" required placeholder="(81) 99999-9999">
+                
+                <label for="servico">Descrição do Serviço *</label>
+                <textarea id="servico" required placeholder="Ex: Banho e Tosa Completa"></textarea>
+                
+                <div class="row">
+                    <div>
+                        <label for="data">Data *</label>
+                        <input type="date" id="data" required>
+                    </div>
+                    <div>
+                        <label for="hora">Hora *</label>
+                        <input type="time" id="hora" required>
+                    </div>
+                </div>
+                <button type="submit" class="btn-primary">Finalizar Agendamento</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
